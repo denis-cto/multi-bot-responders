@@ -17,7 +17,7 @@
     "config-uncached": "^1.0.2",
     "crypto": "0.0.3",
     "csv-write-stream": "^2.0.0",
-    "express": "^4.16.3",
+    "express": "^4.22.1",
     "forever": "^0.15.3",
     "get-urls": "^7.2.0",
     "globalize": "^1.4.0",
