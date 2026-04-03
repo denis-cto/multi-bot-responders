@@ -18,7 +18,7 @@
     "crypto": "0.0.3",
     "csv-write-stream": "^2.0.0",
     "express": "^4.16.3",
-    "forever": "^0.15.3",
+    "forever": "^4.0.3",
     "get-urls": "^7.2.0",
     "globalize": "^1.4.0",
     "import-fresh": "^3.1.0",
